@@ -16,10 +16,10 @@
 <img align="right" width="300" style="margin-left:" src="./.github/spiderman-angry.gif"/>
 
 <h3>
-I'm a Web Developer 💻!
+I'm a Full-Stack Developer 💻!
 </h3> 
 
-I love the spider-man, CR7 and Greek mythology 😎
+I love the spider-man 😎
 
 </div>
 
