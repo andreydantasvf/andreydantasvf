@@ -16,16 +16,22 @@
 <img align="right" width="300" style="margin-left:" src="./.github/spiderman-angry.gif"/>
 
 <h3>
-I'm a Full-Stack Developer 💻!
+Desenvolvedor full-stack TypeScript em Patos-PB.
 </h3> 
 
-- Amo o homem-aranha
-- Louco pelo Flamengo
-- Fanboy do JavaScript
-- Odeio imposto
-- Não gosto do detran
+- **Co-founder e desenvolvedor do [Flotte](https://flotte.com.br)**: gestão de frotas usada por mais de 30 prefeituras, com mais de 3 mil veículos cadastrados.
+- **Desenvolvedor full-stack na Telcomanager**: chat de IA, integrações MCP, frontend, testes, CI/CD e DevOps.
+- Trabalho com IA de forma estruturada: specs, arquitetura documentada, skills e testes antes do código.
 
 </div>
+ 
+## Fora do código
+ 
+Fã do Homem-Aranha, louco pelo Flamengo e fanboy do JavaScript.
+ 
+## Contato
+ 
+[Portfólio](https://andreydantas.com.br) · [LinkedIn](https://linkedin.com/in/andreydantasvf) · [E-mail](mailto:andreydantasvf@gmail.com)
 
 ## 🛠 **Minhas ferramentas:**
 
